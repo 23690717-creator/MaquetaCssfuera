@@ -1,0 +1,115 @@
+    body, html {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #0e0e0e;
+      color: #f5f5f5;
+    }
+
+    #contenedor {
+      width: 100%;
+    }
+
+    header {
+      width: 100%;
+      height: 15vh;
+      display: flex;
+      align-items: center;
+      background: linear-gradient(90deg, #107C10, #0e0e0e);
+      color: white;
+    }
+
+    #logo {
+      width: 15%;
+      text-align: center;
+    }
+
+    #logo img {
+      max-height: 80%;
+      height: 100px;
+      width: auto;
+      transition: transform 0.6s ease;
+      transform: scale(1);
+    }
+
+    #logo img:hover {
+      transform: scale(1.1);
+    }
+
+    #slogan {
+      width: 85%;
+      font-size: 1.5rem;
+      font-weight: bold;
+      padding-left: 20px;
+    }
+
+    /* ===== NAVBAR VERDE XBOX ===== */
+    .navbar {
+      background-color: #107C10 !important;
+      border-bottom: 3px solid #0e0e0e;
+    }
+
+    .navbar .nav-link,
+    .navbar-brand,
+    .navbar-toggler-icon {
+      color: #224d11 !important;
+      font-weight: bold;
+      transition: color 0.3s ease, text-shadow 0.3s ease;
+    }
+
+    .navbar .nav-link:hover,
+    .navbar-brand:hover {
+      color: #0e0e0e !important;
+      text-shadow: 0 0 10px #2cff2c;
+    }
+
+    .dropdown-menu {
+      background-color: #1a1a1a;
+      border: 1px solid #107C10;
+    }
+
+    .dropdown-item {
+      color: #49a131;
+      transition: background 0.3s ease, color 0.3s ease;
+    }
+
+    .dropdown-item:hover {
+      background-color: #107C10;
+      color: #0e0e0e;
+    }
+
+    /* ===== ASIDE Y SECTION ===== */
+    aside {
+      background-color: #1a1a1a;
+      width: 20%;
+      height: 60vh;
+      float: left;
+      padding: 15px;
+      box-sizing: border-box;
+    }
+
+    section {
+      background-color: #222;
+      width: 80%;
+      height: 60vh;
+      float: right;
+      padding: 20px;
+      box-sizing: border-box;
+      overflow-y: auto;
+      text-shadow: 5px 5px 5px #454343;
+    }
+
+    section h1 {
+      color: #107C10;
+      text-shadow: 2px 2px 4px rgba(73, 226, 17, 0.5);
+    }
+
+    footer {
+      clear: both;
+      background-color: #0e0e0e;
+      color: #ccc;
+      text-align: center;
+      padding: 15px 0;
+      font-size: 0.9rem;
+    }
